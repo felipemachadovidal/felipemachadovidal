@@ -14,7 +14,7 @@ Building scalable applications with **Java, Spring Boot, PHP, Laravel & Magento 
     <img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white"/>
 </a>
 
-<a href="mailto:SEU_EMAIL">
+<a href="mailto:lipem61@gmail.com">
     <img src="https://img.shields.io/badge/Email-EA4335?style=for-the-badge&logo=gmail&logoColor=white"/>
 </a>
 
@@ -126,20 +126,12 @@ I enjoy solving complex backend problems, learning new technologies and designin
 
 # 🏆 Highlights
 
-- 💼 Backend Developer at **Sou Energy**
 - ☕ Experience with **Java & Spring Boot**
 - 🛒 Enterprise development with **Magento 2**
 - ⚙️ REST APIs & System Integrations
 - ☁️ AWS Cloud Practitioner Certified
-- 🌎 Looking for international opportunities
 
----
 
-# 🚀 Featured Projects
-
-Coming soon...
-
----
 
 # 📚 Currently Learning
 
