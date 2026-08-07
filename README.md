@@ -62,7 +62,6 @@ I enjoy solving complex backend problems, learning new technologies and designin
 <p>
 <img src="https://skillicons.dev/icons?i=spring"/>
 <img src="https://skillicons.dev/icons?i=laravel"/>
-<img src="https://cdn.simpleicons.org/magento/EE672F" width="48"/>
 </p>
 
 ### Databases
@@ -129,8 +128,6 @@ I enjoy solving complex backend problems, learning new technologies and designin
 - ☕ Experience with **Java & Spring Boot**
 - 🛒 Enterprise development with **Magento 2**
 - ⚙️ REST APIs & System Integrations
-- ☁️ AWS Cloud Practitioner Certified
-
 
 
 # 📚 Currently Learning
