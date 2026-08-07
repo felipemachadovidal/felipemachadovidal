@@ -1,40 +1,49 @@
-```md
 <div align="center">
 
-# 👋 Hello, I'm Felipe Machado Vidal
+# 👋 Hi, I'm Felipe Machado Vidal
 
-<img src="https://readme-typing-svg.herokuapp.com?font=Fira+Code&size=28&pause=1200&color=3B82F6&center=true&vCenter=true&width=700&lines=Backend+Developer;Java+%7C+Spring+Boot;PHP+%7C+Laravel+%7C+Magento+2;Cloud+Enthusiast;Always+Learning+🚀" />
+### Backend Software Engineer
 
-### Building scalable backend applications and solving real-world problems.
+Building scalable applications with **Java, Spring Boot, PHP, Laravel & Magento 2**
 
-<p>
-<img src="https://komarev.com/ghpvc/?username=SEU_USUARIO&style=for-the-badge&color=blue"/>
-<img src="https://img.shields.io/github/followers/SEU_USUARIO?style=for-the-badge"/>
-<img src="https://img.shields.io/github/stars/SEU_USUARIO?style=for-the-badge"/>
-</p>
+<img src="https://readme-typing-svg.herokuapp.com?font=JetBrains+Mono&size=22&duration=3000&pause=1000&center=true&vCenter=true&width=700&color=3B82F6&lines=Backend+Developer;Java+%7C+Spring+Boot;PHP+%7C+Laravel+%7C+Magento+2;AWS+Cloud+Practitioner;Always+Learning+🚀" />
+
+<br>
+
+<a href="https://linkedin.com/in/felipe-machado-vidal">
+    <img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white"/>
+</a>
+
+<a href="mailto:SEU_EMAIL">
+    <img src="https://img.shields.io/badge/Email-EA4335?style=for-the-badge&logo=gmail&logoColor=white"/>
+</a>
+
+<img src="https://komarev.com/ghpvc/?username=felipemachadovidal&style=for-the-badge&color=blue"/>
 
 </div>
 
 ---
 
-# 💫 About Me
+# 🚀 About Me
 
-💻 Backend Developer passionate about building scalable software.
+I'm a Backend Developer passionate about creating scalable, maintainable and high-performance software.
 
-🚀 Currently working with **PHP, Laravel, Magento 2 and MariaDB**
+Currently I'm working with enterprise eCommerce solutions using **Magento 2**, **Laravel**, **PHP** and **MariaDB**, while continuously improving my knowledge of software engineering.
 
-☕ Previous experience with **Java & Spring Boot Microservices**
+Previously I worked with **Java** and **Spring Boot**, building REST APIs and microservices.
 
-☁️ AWS Cloud Practitioner Certified
+I enjoy solving complex backend problems, learning new technologies and designing clean architectures.
 
-📚 Currently studying:
+---
 
+# 💼 Current Focus
+
+- Backend Engineering
 - Software Architecture
 - Distributed Systems
-- System Design
-- Cloud Engineering
-
-🌍 Goal: Work on international backend projects.
+- Cloud Computing (AWS)
+- Performance Optimization
+- Clean Architecture
 
 ---
 
@@ -43,116 +52,112 @@
 ### Languages
 
 <p>
-<img src="https://skillicons.dev/icons?i=java,php,python"/>
+<img src="https://skillicons.dev/icons?i=java"/>
+<img src="https://skillicons.dev/icons?i=php"/>
+<img src="https://skillicons.dev/icons?i=python"/>
 </p>
 
 ### Backend
 
 <p>
-<img src="https://skillicons.dev/icons?i=spring,laravel"/>
-<img src="https://go-skill-icons.vercel.app/api/icons?i=magento"/>
+<img src="https://skillicons.dev/icons?i=spring"/>
+<img src="https://skillicons.dev/icons?i=laravel"/>
+<img src="https://cdn.simpleicons.org/magento/EE672F" width="48"/>
 </p>
 
-### Database
+### Databases
 
 <p>
-<img src="https://skillicons.dev/icons?i=mysql,postgres,mongodb"/>
+<img src="https://skillicons.dev/icons?i=mysql"/>
+<img src="https://skillicons.dev/icons?i=postgres"/>
+<img src="https://skillicons.dev/icons?i=mongodb"/>
 </p>
 
-### DevOps & Cloud
+### Cloud & DevOps
 
 <p>
-<img src="https://skillicons.dev/icons?i=aws,docker,git,github"/>
+<img src="https://skillicons.dev/icons?i=aws"/>
+<img src="https://skillicons.dev/icons?i=docker"/>
+<img src="https://skillicons.dev/icons?i=git"/>
+<img src="https://skillicons.dev/icons?i=github"/>
 </p>
 
-### IDE
+### IDEs
 
 <p>
-<img src="https://skillicons.dev/icons?i=vscode,idea,phpstorm"/>
+<img src="https://skillicons.dev/icons?i=idea"/>
+<img src="https://skillicons.dev/icons?i=phpstorm"/>
+<img src="https://skillicons.dev/icons?i=vscode"/>
 </p>
 
 ---
 
-# 📊 GitHub Analytics
+# 📊 GitHub Stats
 
-<p align="center">
+<div align="center">
 
-<img height="170" src="https://github-readme-stats.vercel.app/api?username=SEU_USUARIO&show_icons=true&theme=tokyonight&hide_border=true"/>
+<img height="170" src="https://github-readme-stats.vercel.app/api?username=felipemachadovidal&show_icons=true&theme=tokyonight&hide_border=true"/>
 
-<img height="170" src="https://github-readme-stats.vercel.app/api/top-langs/?username=SEU_USUARIO&layout=compact&theme=tokyonight&hide_border=true"/>
+<img height="170" src="https://github-readme-stats.vercel.app/api/top-langs/?username=felipemachadovidal&layout=compact&theme=tokyonight&hide_border=true"/>
 
-</p>
-
-<p align="center">
-
-<img src="https://streak-stats.demolab.com?user=SEU_USUARIO&theme=tokyonight&hide_border=true"/>
-
-</p>
+</div>
 
 ---
 
-# 🏆 GitHub Trophies
+# 🔥 GitHub Streak
 
-<p align="center">
+<div align="center">
 
-<img src="https://github-profile-trophy.vercel.app/?username=SEU_USUARIO&theme=tokyonight&no-frame=true&row=1&column=7"/>
+<img src="https://streak-stats.demolab.com?user=felipemachadovidal&theme=tokyonight&hide_border=true"/>
 
-</p>
-
----
-
-# 🚀 Featured Projects
-
-### 🛒 Magento 2
-
-- Custom Modules
-- Payment Integrations
-- Checkout Customization
-- ERP Integrations
-
-### ☕
-
-Java Projects
-
-- REST APIs
-- Spring Boot Microservices
-- Authentication
-- Clean Architecture
-
-### ⚡ Personal Projects
-
-- Backend APIs
-- Docker Environments
-- Cloud Experiments
-- Open Source
+</div>
 
 ---
 
 # 📈 Contribution Graph
 
-<p align="center">
+<div align="center">
 
-<img src="https://github-readme-activity-graph.vercel.app/graph?username=SEU_USUARIO&theme=tokyo-night&hide_border=true"/>
+<img src="https://github-readme-activity-graph.vercel.app/graph?username=felipemachadovidal&theme=tokyo-night&hide_border=true"/>
 
-</p>
-
----
-
-# 🐍 Contribution Snake
-
-<p align="center">
-
-<img src="https://raw.githubusercontent.com/Platane/snk/output/github-contribution-grid-snake-dark.svg"/>
-
-</p>
+</div>
 
 ---
 
-# 🌎 Connect with Me
+# 🏆 Highlights
 
-<p>
+- 💼 Backend Developer at **Sou Energy**
+- ☕ Experience with **Java & Spring Boot**
+- 🛒 Enterprise development with **Magento 2**
+- ⚙️ REST APIs & System Integrations
+- ☁️ AWS Cloud Practitioner Certified
+- 🌎 Looking for international opportunities
 
-<a href="https://linkedin.com/in/SEU_LINKEDIN">
+---
+
+# 🚀 Featured Projects
+
+Coming soon...
+
+---
+
+# 📚 Currently Learning
+
+- Software Architecture
+- Design Patterns
+- Domain Driven Design
+- Distributed Systems
+- Kubernetes
+- AWS Services
+- System Design
+
+---
+
+# 📫 Let's Connect
+
+<div align="center">
+
+<a href="https://linkedin.com/in/felipe-machado-vidal">
 <img src="https://skillicons.dev/icons?i=linkedin"/>
 </a>
 
@@ -160,13 +165,14 @@ Java Projects
 <img src="https://skillicons.dev/icons?i=gmail"/>
 </a>
 
-</p>
+</div>
 
 ---
 
 <div align="center">
 
-### 🚀 *Code. Learn. Build. Repeat.*
+### ⭐ Code • Learn • Build • Repeat ⭐
+
+*"Great software is built one commit at a time."*
 
 </div>
-```
