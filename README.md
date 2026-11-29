@@ -1,158 +1,58 @@
 <div align="center">
 
-# 👋 Hi, I'm Felipe Machado Vidal
+# Felipe Machado Vidal
 
-### Backend Software Engineer
+**Backend Software Engineer** · Java · Spring Boot · PHP · Laravel · Magento 2
 
-Building scalable applications with **Java, Spring Boot, PHP, Laravel & Magento 2**
+<img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&size=20&duration=3000&pause=1000&color=3B82F6&center=true&vCenter=true&width=600&lines=Backend+Software+Engineer;Java+%7C+Spring+Boot+%7C+REST+APIs;PHP+%7C+Laravel+%7C+Magento+2;AWS+Certified+Cloud+Practitioner" alt="Typing SVG" />
 
-<img src="https://readme-typing-svg.herokuapp.com?font=JetBrains+Mono&size=22&duration=3000&pause=1000&center=true&vCenter=true&width=700&color=3B82F6&lines=Backend+Developer;Java+%7C+Spring+Boot;PHP+%7C+Laravel+%7C+Magento+2;AWS+Cloud+Practitioner;Always+Learning+🚀" />
-
-<br>
-
-<a href="https://linkedin.com/in/felipe-machado-vidal">
-    <img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white"/>
-</a>
-
-<a href="mailto:lipem61@gmail.com">
-    <img src="https://img.shields.io/badge/Email-EA4335?style=for-the-badge&logo=gmail&logoColor=white"/>
-</a>
-
-<img src="https://komarev.com/ghpvc/?username=felipemachadovidal&style=for-the-badge&color=blue"/>
+<a href="https://linkedin.com/in/felipe-machado-vidal"><img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn"/></a>
+<a href="mailto:lipem61@gmail.com"><img src="https://img.shields.io/badge/Email-EA4335?style=for-the-badge&logo=gmail&logoColor=white" alt="Email"/></a>
 
 </div>
 
 ---
 
-# 🚀 About Me
+## About me
 
-I'm a Backend Developer passionate about creating scalable, maintainable and high-performance software.
+Backend engineer focused on building **scalable, maintainable and high-performance** systems.
 
-Currently I'm working with enterprise eCommerce solutions using **Magento 2**, **Laravel**, **PHP** and **MariaDB**, while continuously improving my knowledge of software engineering.
+- 🛒 Currently at **Sou Energy**, developing enterprise eCommerce solutions with **Magento 2, Laravel, PHP and MariaDB**
+- ☕ Previous experience with **Java and Spring Boot**, building REST APIs and microservices
+- ⚙️ Strong interest in system integrations, performance optimization and clean architecture
+- 📚 Currently studying **System Design, Domain-Driven Design, Kubernetes and AWS**
 
-Previously I worked with **Java** and **Spring Boot**, building REST APIs and microservices.
+## Tech stack
 
-I enjoy solving complex backend problems, learning new technologies and designing clean architectures.
-
----
-
-# 💼 Current Focus
-
-- Backend Engineering
-- Software Architecture
-- Distributed Systems
-- Cloud Computing (AWS)
-- Performance Optimization
-- Clean Architecture
-
----
-
-# 🛠 Tech Stack
-
-### Languages
-
-<p>
-<img src="https://skillicons.dev/icons?i=java"/>
-<img src="https://skillicons.dev/icons?i=php"/>
-<img src="https://skillicons.dev/icons?i=python"/>
+<p align="left">
+  <img src="https://skillicons.dev/icons?i=java,spring,kotlin,php,laravel,python&perline=12" alt="Languages and frameworks"/>
 </p>
 
-### Backend
-
-<p>
-<img src="https://skillicons.dev/icons?i=spring"/>
-<img src="https://skillicons.dev/icons?i=laravel"/>
+<p align="left">
+  <img src="https://skillicons.dev/icons?i=mysql,postgres,mongodb,aws,docker,git,github,linux&perline=12" alt="Databases, cloud and tools"/>
 </p>
 
-### Databases
-
-<p>
-<img src="https://skillicons.dev/icons?i=mysql"/>
-<img src="https://skillicons.dev/icons?i=postgres"/>
-<img src="https://skillicons.dev/icons?i=mongodb"/>
+<p align="left">
+  <img src="https://img.shields.io/badge/Magento_2-EE672F?style=flat-square" alt="Magento 2"/>
+  <img src="https://img.shields.io/badge/MariaDB-003545?style=flat-square&logo=mariadb&logoColor=white" alt="MariaDB"/>
+  <img src="https://img.shields.io/badge/REST_APIs-222222?style=flat-square&logo=postman&logoColor=FF6C37" alt="REST APIs"/>
+  <img src="https://img.shields.io/badge/AWS_Cloud_Practitioner-232F3E?style=flat-square&logo=amazonwebservices&logoColor=FF9900" alt="AWS Cloud Practitioner"/>
 </p>
 
-### Cloud & DevOps
+## Featured projects
 
-<p>
-<img src="https://skillicons.dev/icons?i=aws"/>
-<img src="https://skillicons.dev/icons?i=docker"/>
-<img src="https://skillicons.dev/icons?i=git"/>
-<img src="https://skillicons.dev/icons?i=github"/>
-</p>
+| Project | Description | Stack |
+|---|---|---|
+| [ticket-event-manager](https://github.com/felipemachadovidal/ticket-event-manager) | Event and ticket management API | Java · Spring Boot |
+| [Cart_System](https://github.com/felipemachadovidal/Cart_System) | Shopping cart system | Java |
+| [Fullstack-PHP-React-CRUD](https://github.com/felipemachadovidal/Fullstack-PHP-React-CRUD) | Full-stack CRUD application | PHP · Laravel · React |
+| [chess-system-java](https://github.com/felipemachadovidal/chess-system-java) | Chess game engine with OOP | Java |
 
-### IDEs
-
-<p>
-<img src="https://skillicons.dev/icons?i=idea"/>
-<img src="https://skillicons.dev/icons?i=phpstorm"/>
-<img src="https://skillicons.dev/icons?i=vscode"/>
-</p>
-
----
-
-# 📊 GitHub Stats
+## GitHub activity
 
 <div align="center">
 
-<img height="170" src="https://github-readme-stats.vercel.app/api?username=felipemachadovidal&show_icons=true&theme=tokyonight&hide_border=true"/>
-
-<img height="170" src="https://github-readme-stats.vercel.app/api/top-langs/?username=felipemachadovidal&layout=compact&theme=tokyonight&hide_border=true"/>
-
-</div>
-
----
-
-# 🔥 GitHub Streak
-
-<div align="center">
-
-<img src="https://streak-stats.demolab.com?user=felipemachadovidal&theme=tokyonight&hide_border=true"/>
-
-</div>
-
----
-
-# 📈 Contribution Graph
-
-<div align="center">
-
-<img src="https://github-readme-activity-graph.vercel.app/graph?username=felipemachadovidal&theme=tokyo-night&hide_border=true"/>
-
-</div>
-
----
-
-# 🏆 Highlights
-
-- ☕ Experience with **Java & Spring Boot**
-- 🛒 Enterprise development with **Magento 2**
-- ⚙️ REST APIs & System Integrations
-
-
-# 📚 Currently Learning
-
-- Software Architecture
-- Design Patterns
-- Domain Driven Design
-- Distributed Systems
-- Kubernetes
-- AWS Services
-- System Design
-
----
-
-# 📫 Let's Connect
-
-<div align="center">
-
-<a href="https://linkedin.com/in/felipe-machado-vidal">
-<img src="https://skillicons.dev/icons?i=linkedin"/>
-</a>
-
-<a href="mailto:SEU_EMAIL">
-<img src="https://skillicons.dev/icons?i=gmail"/>
-</a>
+<img src="https://streak-stats.demolab.com?user=felipemachadovidal&theme=tokyonight&hide_border=true" alt="GitHub streak"/>
 
 </div>
 
@@ -160,8 +60,6 @@ I enjoy solving complex backend problems, learning new technologies and designin
 
 <div align="center">
 
-### ⭐ Code • Learn • Build • Repeat ⭐
-
-*"Great software is built one commit at a time."*
+*Open to connecting and talking about backend engineering, architecture and eCommerce.*
 
 </div>
